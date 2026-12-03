@@ -22,6 +22,7 @@ const opcao = prompt("Qual opção de produto você deseja? Escolha 1 ou 2");
 
 if (opcao === "1") {
     alert("Produto disponível.");
+
     alert(nomeProduto);
     alert(precoMouse);
     alert(estoqueMouse);
