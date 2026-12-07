@@ -1,3 +1,4 @@
+// Respostas aparecem nos comentários abaixo
 alert("------ DADOS DA LOJA -------");
 alert("Opção 1: Mouse - preço unitário de 50; estoque de 12 unidades");
 alert("Opção 2: Teclado - preço unitário de 120; estoque de 8 unidades");
